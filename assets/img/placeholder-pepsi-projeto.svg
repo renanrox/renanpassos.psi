@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
+  <title id="t">Placeholder dos bastidores do PEPSI</title><desc id="d">Substituir por uma foto do ambiente de gravação, roteiro ou estudo do canal.</desc>
+  <rect width="1200" height="900" fill="#163b3f"/>
+  <path d="M70 130h1060M70 210h1060M70 290h1060M70 370h1060M70 450h1060M70 530h1060" stroke="#dfe8e1" stroke-opacity=".08" stroke-width="3"/>
+  <rect x="130" y="130" width="610" height="430" rx="24" fill="#f8f5ed" opacity=".95"/>
+  <path d="M435 130v430M205 225h170M205 295h125M500 225h170M500 295h105" stroke="#71897e" stroke-width="13" stroke-linecap="round" opacity=".55"/>
+  <rect x="835" y="150" width="210" height="285" rx="18" fill="#b5664d" opacity=".9"/>
+  <path d="m900 235 92 58-92 58V235Z" fill="#fffdf8"/>
+  <text x="125" y="720" fill="#d7b79e" font-family="Arial,sans-serif" font-size="33" font-weight="700" letter-spacing="9">PEPSI</text>
+  <text x="125" y="772" fill="#f8f5ed" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="3">IMAGEM 03 · BASTIDORES DO PROJETO</text>
+  <text x="127" y="820" fill="#a9beb8" font-family="Arial,sans-serif" font-size="22">Roteiro, gravação, mesa de estudos ou produção</text>
+</svg>

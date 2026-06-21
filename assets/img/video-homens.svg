@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Miniatura provisória sobre saúde mental dos homens</title>
+  <rect width="640" height="360" fill="#efe9db"/>
+  <path d="M0 268 189 88l166 163L513 91l127 124v145H0v-92Z" fill="#71897e" opacity=".86"/>
+  <path d="M112 68h166v112H112z" fill="#fffdf8" stroke="#b5664d" stroke-width="3"/>
+  <path d="m151 180-15 31 48-31" fill="#fffdf8" stroke="#b5664d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M147 104h96M147 130h64" stroke="#b5664d" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+  <circle cx="447" cy="173" r="52" fill="#173d42"/>
+  <path d="m433 146 41 27-41 27v-54Z" fill="#f8f5ed"/>
+  <text x="38" y="326" fill="#fffdf8" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">PSICOLOGIA DO HOMEM</text>
+</svg>

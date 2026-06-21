@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Placeholder do artigo sobre tristeza</title><desc id="d">Substituir por imagem editorial serena sobre tristeza e saúde mental.</desc>
+  <rect width="1200" height="675" fill="#dce5de"/>
+  <path d="M0 520c176-109 350-133 521-72 197 71 424 48 679-69v296H0V520Z" fill="#71897e"/>
+  <circle cx="340" cy="283" r="148" fill="#fffdf8" opacity=".8"/>
+  <path d="M300 332c30 24 69 24 101 0" fill="none" stroke="#b5664d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M277 257h4M418 257h4" stroke="#173d42" stroke-width="18" stroke-linecap="round"/>
+  <text x="650" y="280" fill="#173d42" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="4">IMAGEM 04</text>
+  <text x="650" y="334" fill="#536568" font-family="Arial,sans-serif" font-size="27">TRISTEZA E SINAIS DE ALERTA</text>
+</svg>

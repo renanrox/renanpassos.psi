@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">Placeholder do artigo sobre homens e sofrimento</title><desc id="d">Substituir por imagem editorial respeitosa sobre masculinidade e silêncio emocional.</desc>
+  <rect width="1200" height="675" fill="#efe9db"/>
+  <path d="M0 490 280 230l255 238 260-306 405 372v141H0V490Z" fill="#173d42" opacity=".9"/>
+  <rect x="118" y="105" width="430" height="245" rx="22" fill="#fffdf8" stroke="#b5664d" stroke-width="4"/>
+  <path d="m210 350-38 75 112-75" fill="#fffdf8" stroke="#b5664d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M205 180h255M205 235h165" stroke="#b5664d" stroke-width="12" stroke-linecap="round" opacity=".6"/>
+  <text x="670" y="257" fill="#173d42" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="4">IMAGEM 05</text>
+  <text x="670" y="312" fill="#536568" font-family="Arial,sans-serif" font-size="27">MASCULINIDADE E ESCUTA</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="t d">
+  <title id="t">Placeholder da formação acadêmica</title><desc id="d">Substituir por retrato vertical de Renan estudando ou em ambiente acadêmico.</desc>
+  <rect width="900" height="1200" fill="#dfe8e1"/>
+  <path d="M0 840c166-165 321-226 464-182 159 49 305 25 436-72v614H0V840Z" fill="#173d42"/>
+  <circle cx="450" cy="380" r="185" fill="#d8b39c"/>
+  <path d="M267 383c8-170 79-255 210-255 128 0 199 96 176 258-39-71-103-115-190-129-58 58-123 100-196 126Z" fill="#27484b"/>
+  <path d="M120 120h210M120 170h125" stroke="#71897e" stroke-width="12" stroke-linecap="round" opacity=".5"/>
+  <path d="M145 1200c12-305 115-498 305-498 197 0 303 193 314 498H145Z" fill="#254d50"/>
+  <text x="80" y="1080" fill="#f8f5ed" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="5">IMAGEM 08</text>
+  <text x="80" y="1132" fill="#b8cac4" font-family="Arial,sans-serif" font-size="25">RETRATO DE FORMAÇÃO</text>
+</svg>

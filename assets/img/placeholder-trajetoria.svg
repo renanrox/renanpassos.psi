@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t d">
+  <title id="t">Placeholder da trajetória acadêmica</title><desc id="d">Substituir por uma foto de Renan estudando ou lendo.</desc>
+  <rect width="1200" height="800" fill="#dfe8e1"/>
+  <path d="M0 615c210-150 412-193 607-129 212 70 410 48 593-65v379H0V615Z" fill="#173d42" opacity=".93"/>
+  <rect x="115" y="120" width="420" height="310" rx="18" fill="#fffdf8" stroke="#71897e" stroke-width="4"/>
+  <path d="M325 120v310M165 190h112M165 245h130M373 190h110M373 245h82" stroke="#71897e" stroke-width="10" stroke-linecap="round" opacity=".5"/>
+  <path d="M725 126h285M725 183h190" stroke="#b5664d" stroke-width="12" stroke-linecap="round" opacity=".7"/>
+  <text x="85" y="700" fill="#f8f5ed" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="5">IMAGEM 01 · TRAJETÓRIA</text>
+  <text x="87" y="748" fill="#b8cac4" font-family="Arial,sans-serif" font-size="23">Foto horizontal · estudo, leitura ou ambiente acadêmico</text>
+</svg>

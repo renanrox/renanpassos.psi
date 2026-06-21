@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Miniatura provisória sobre psicopatologia</title>
+  <rect width="640" height="360" fill="#173d42"/>
+  <path d="M0 0h640v360H0z" fill="none" stroke="#2c5557" stroke-width="48"/>
+  <path d="M82 75h130M82 105h82M428 252h120M467 282h81" stroke="#d7b79e" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <path d="M320 69c-69 0-125 56-125 125 0 46 25 86 62 108v-62h126v62c37-22 62-62 62-108 0-69-56-125-125-125Z" fill="#dfe8e1" opacity=".96"/>
+  <path d="M320 98v129M273 121c-21 20-29 43-24 70M367 121c21 20 29 43 24 70M274 169h92" fill="none" stroke="#71897e" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="320" cy="185" r="29" fill="#b5664d"/>
+  <path d="m312 171 22 14-22 14v-28Z" fill="#fffdf8"/>
+  <text x="38" y="326" fill="#f8f5ed" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">PSICOPATOLOGIA</text>
+</svg>

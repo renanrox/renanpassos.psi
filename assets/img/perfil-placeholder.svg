@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder de foto profissional</title>
+  <desc id="desc">Composição abstrata em tons de verde e bege para ser substituída pela foto de Renan Passos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6ece5"/>
+      <stop offset="1" stop-color="#cad8cf"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b5558"/>
+      <stop offset="1" stop-color="#173d42"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="760" fill="url(#bg)"/>
+  <path d="M-30 600c96-124 195-183 298-176 103 6 225 78 402 217v119H-30V600Z" fill="#b5664d" opacity=".16"/>
+  <path d="M435 66c76 30 127 80 153 150 26 71 17 142-29 216" fill="none" stroke="#fff" stroke-opacity=".44" stroke-width="2"/>
+  <circle cx="320" cy="260" r="112" fill="#d8b39c"/>
+  <path d="M211 261c5-104 48-156 127-156 78 0 121 59 107 157-24-43-63-70-116-79-35 35-74 58-118 78Z" fill="#27484b"/>
+  <path d="M129 760c8-187 71-307 191-307 123 0 190 120 197 307H129Z" fill="url(#body)"/>
+  <path d="m256 444 64 68 67-68 31 29-99 126-96-126 33-29Z" fill="#f8f5ed" opacity=".92"/>
+  <path d="M112 94h95M112 119h57" stroke="#71897e" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+  <circle cx="542" cy="565" r="46" fill="none" stroke="#b5664d" stroke-width="2" opacity=".35"/>
+  <circle cx="542" cy="565" r="29" fill="none" stroke="#b5664d" stroke-width="2" opacity=".35"/>
+</svg>

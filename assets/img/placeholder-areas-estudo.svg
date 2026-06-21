@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-labelledby="t d">
+  <title id="t">Placeholder das áreas de estudo</title><desc id="d">Substituir por uma composição de livros, cadernos e materiais de Psicologia.</desc>
+  <rect width="1600" height="700" fill="#efe9db"/>
+  <path d="M1020-50 1700 630v120h-382L638 70 1020-50Z" fill="#71897e" opacity=".6"/>
+  <rect x="105" y="105" width="610" height="405" rx="20" fill="#fffdf8" stroke="#b7c4bd" stroke-width="4"/>
+  <path d="M410 105v405M175 182h172M175 246h128M475 182h172M475 246h112" stroke="#71897e" stroke-width="11" stroke-linecap="round" opacity=".55"/>
+  <rect x="970" y="145" width="395" height="58" rx="10" fill="#173d42"/>
+  <rect x="920" y="225" width="445" height="58" rx="10" fill="#b5664d"/>
+  <rect x="1035" y="305" width="330" height="58" rx="10" fill="#bd9b61"/>
+  <text x="105" y="612" fill="#173d42" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="5">IMAGEM 02 · ÁREAS DE ESTUDO</text>
+</svg>

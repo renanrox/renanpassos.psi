@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Miniatura provisória sobre formação em Psicologia</title>
+  <rect width="640" height="360" fill="#dfe8e1"/>
+  <path d="M0 286c115-80 237-103 366-67 95 27 186 19 274-24v165H0v-74Z" fill="#173d42" opacity=".93"/>
+  <path d="M100 70h216v145H100z" fill="#fffdf8" stroke="#71897e" stroke-width="3"/>
+  <path d="M208 70v145M130 107h48M130 132h62M238 107h48M238 132h40" stroke="#71897e" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <path d="M433 95h116M433 125h76" stroke="#b5664d" stroke-width="8" stroke-linecap="round" opacity=".76"/>
+  <circle cx="486" cy="227" r="48" fill="#b5664d"/>
+  <path d="m474 203 36 24-36 24v-48Z" fill="#fffdf8"/>
+  <text x="38" y="326" fill="#fffdf8" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">FORMAÇÃO EM PSICOLOGIA</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Renan Passos - Psicologia em Formação e PEPSI</title>
+  <desc id="desc">Capa social em azul petróleo, bege e terracota.</desc>
+  <rect width="1200" height="630" fill="#173d42"/>
+  <path d="M714-100 1280 466v264H1044L478 164 714-100Z" fill="#244e51"/>
+  <path d="M968 0v630M1014 0v630M1060 0v630" stroke="#f8f5ed" stroke-opacity=".08" stroke-width="2"/>
+  <rect x="82" y="80" width="78" height="78" rx="18" fill="none" stroke="#dfe8e1" stroke-width="2"/>
+  <text x="103" y="130" fill="#f8f5ed" font-family="Georgia, serif" font-size="30">RP</text>
+  <text x="82" y="255" fill="#f8f5ed" font-family="Georgia, serif" font-size="68" font-weight="700">Renan Passos</text>
+  <text x="82" y="310" fill="#d7b79e" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="6">PSICOLOGIA EM FORMAÇÃO</text>
+  <path d="M82 365h168" stroke="#b5664d" stroke-width="4"/>
+  <text x="82" y="435" fill="#dfe8e1" font-family="Georgia, serif" font-size="35">Ética, ciência e responsabilidade.</text>
+  <text x="82" y="535" fill="#a9beb8" font-family="Arial, sans-serif" font-size="24">PEPSI — Projeto de Estudos Para Psicologia</text>
+</svg>
